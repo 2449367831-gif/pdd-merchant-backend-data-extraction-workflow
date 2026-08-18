@@ -1,0 +1,36 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local runtimes and Codex/n8n working directories
+node_modules/
+.agents/
+.codex/
+.artifact_work/
+outputs/
+work/
+_tmp_*/
+
+# Generated exports and operational data
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.docx
+*.pdf
+*.log
+*_request*.json
+*_params*.json
+*_rows*.json
+*_prices*.json
+*_summary*.json
+*_metadata*.json
+n8n-*.json
+price_compare*.json
+scrape_data_database_dictionary.md
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
